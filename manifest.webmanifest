@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "FluentPath English Academy",
+  "short_name": "FluentPath",
+  "description": "English for school, work and everyday life",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1829",
+  "theme_color": "#102439",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Practice Studio",
+      "url": "practice-studio.html"
+    },
+    {
+      "name": "Live Tutor",
+      "url": "ai-chat.html?view=live"
+    },
+    {
+      "name": "Learning Hub",
+      "url": "learning-hub.html"
+    }
+  ]
+}
