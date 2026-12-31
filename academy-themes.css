@@ -73,3 +73,22 @@ body.it-academy .side .brand b{font-size:19px!important;letter-spacing:-.5px;col
 body.it-academy .side .brand small{font-size:10px!important;letter-spacing:.075em;color:#b0d1da!important;margin-top:4px;white-space:nowrap}
 body.it-academy .side .brand{gap:9px!important}
 @media(max-width:600px){body:not(.it-academy) header.top .brand strong{font-size:20px!important}body:not(.it-academy) header.top .brand small{font-size:9px!important;letter-spacing:.04em}}
+
+/* Mobile theme picker: viewport-safe popup above page cards. */
+@media (max-width:720px){
+  body:not(.it-academy) header.top:has(.academy-theme-menu:not([hidden])),
+  body.it-academy .side:has(.academy-theme-menu:not([hidden])),
+  body.it-academy .main>.top:has(.academy-theme-menu:not([hidden])){
+    position:relative!important;z-index:1000!important;overflow:visible!important;
+    backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  }
+  .academy-theme-picker:has(.academy-theme-menu:not([hidden])){z-index:1001!important;overflow:visible!important}
+  .academy-theme-menu{
+    position:fixed!important;inset:auto!important;top:50%!important;left:50%!important;
+    transform:translate(-50%,-50%)!important;box-sizing:border-box!important;
+    width:min(320px,calc(100vw - 24px))!important;max-width:calc(100vw - 24px)!important;
+    max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;
+    overscroll-behavior:contain;z-index:1002!important;
+  }
+  .academy-theme-option{min-height:44px;touch-action:manipulation}
+}
