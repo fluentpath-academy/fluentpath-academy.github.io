@@ -92,3 +92,29 @@ body.it-academy .side .brand{gap:9px!important}
   }
   .academy-theme-option{min-height:44px;touch-action:manipulation}
 }
+
+/* Theme coherence: the selected palette overrides legacy IT dark-mode rules. */
+html[data-academy-theme] body.it-academy{--card:var(--th-surface);--white:var(--th-surface);--subtle:var(--th-sub);--accent-dark:var(--th-primary2);--accent-soft:var(--th-sub);--shadow:var(--th-shadow)}
+html[data-academy-theme] body.it-academy:is(.dark,:not(.dark)) :is(.card,.panel,.stat,.tile,.lesson,.course-tile,.level-card,.date){background:var(--th-surface)!important;color:var(--th-ink)!important;border-color:var(--th-line)!important;box-shadow:var(--th-shadow)!important}
+html[data-academy-theme] body.it-academy:is(.dark,:not(.dark)) :is(.question,.word,.example){background:var(--th-sub)!important;color:var(--th-ink)!important;border-color:var(--th-line)!important}
+html[data-academy-theme] body.it-academy:is(.dark,:not(.dark)) .main>.top{color:var(--th-ink)!important}
+/* Standalone course pages share the same palette and keep their content/layout. */
+html[data-academy-standalone][data-academy-theme]{background:var(--th-page)!important;color:var(--th-ink)!important}
+html[data-academy-standalone][data-academy-theme] body{--card:var(--th-surface);--surface:var(--th-surface);--white:var(--th-surface);--subtle:var(--th-sub);--text:var(--th-ink);--primary:var(--th-primary);--border:var(--th-line);--shadow:var(--th-shadow)}
+html[data-academy-standalone][data-academy-theme] header{background:linear-gradient(105deg,var(--th-nav),var(--th-nav2))!important;color:#f3f8ff!important;border-color:var(--th-line)!important;overflow:visible!important}
+html[data-academy-standalone][data-academy-theme] header a{color:#e8f4f7!important}
+html[data-academy-standalone][data-academy-theme] :is(.ar,.arabic,.note,.muted,.subtitle,.desc,.help,.hint){color:var(--th-muted)!important}
+html[data-academy-standalone][data-academy-theme] :is(.panel,.card,.section,.lesson-card,.lesson-detail,.lesson-content,.module,.unit,.activity,.box,.sidebar,.toolbar,.controls,.filters,.study-card,.lesson-header,.course-card,.dialog,.modal,.sheet,.summary,.result,.quiz-card,.word-card,.sentence-card,.context,.content-card){background:var(--th-surface)!important;color:var(--th-ink)!important;border-color:var(--th-line)!important}
+html[data-academy-standalone][data-academy-theme] :is(.situation,.question,.word,.example,.sentence,.note,.notice,.callout,.tip,.exercise,.practice,.feedback,.vocab-item,.vocab-row,.example-row,.grammar-box,.quiz-item,.list-item,.row-card){background:var(--th-sub)!important;color:var(--th-ink)!important;border-color:var(--th-line)!important}
+html[data-academy-standalone][data-academy-theme] :is(button,input,select,textarea):not(.academy-theme-trigger):not(.academy-theme-option){background:var(--th-raised)!important;color:var(--th-ink)!important;border-color:var(--th-line)!important}
+html[data-academy-standalone][data-academy-theme] :is(button,a):is(.primary,.active,.selected,.current,[aria-selected=true],[aria-pressed=true]):not(.academy-theme-option){background:var(--th-primary)!important;color:white!important;border-color:var(--th-primary)!important}
+html[data-academy-standalone][data-academy-theme] :is(.good,.correct,.success){color:var(--th-good-ink)!important;background:var(--th-good)!important}
+html[data-academy-standalone][data-academy-theme] :is(.bad,.wrong,.incorrect,.error){color:var(--th-bad-ink)!important;background:var(--th-bad)!important}
+html[data-academy-standalone][data-academy-theme] a:not(header a):not(.primary):not(.active){color:var(--th-accent)!important}
+html[data-academy-standalone][data-academy-theme] :is(.hero,.academy-hero){color:white!important}
+html[data-academy-standalone][data-academy-theme] :is(.hero,.academy-hero) :is(.ar,.muted,.subtitle,.note){color:#e1edf5!important}
+html[data-academy-standalone][data-academy-theme] :is(.meter,.progress,.bar){background:var(--th-line)!important}
+html[data-academy-standalone][data-academy-theme] :is(.meter,.progress,.bar)>:is(span,i,div){background:var(--th-primary)!important}
+html[data-academy-standalone][data-academy-theme] .academy-theme-picker{margin:8px 0 8px 12px}
+html[data-academy-standalone][data-academy-theme] .academy-theme-picker.standalone-theme-picker{position:fixed;bottom:16px;right:16px;z-index:1000;background:var(--th-nav);border-radius:12px;box-shadow:var(--th-shadow)}
+html[data-academy-standalone][data-academy-theme] .standalone-theme-picker .academy-theme-menu{top:auto;bottom:calc(100% + 8px)}
